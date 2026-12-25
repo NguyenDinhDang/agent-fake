@@ -1,0 +1,16 @@
+# Secrets & local machine configuration — NEVER commit
+.env
+.env.*
+!.env.example
+
+# Python bytecode & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Browser profiles, logs & OS artifacts
+*profile*/
+*.log
+.DS_Store
